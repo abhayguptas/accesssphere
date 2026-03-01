@@ -1,0 +1,47 @@
+{
+  "session_id": "Abhay_calm-vision-access-demo",
+  "start_time": 1772345878.174714,
+  "end_time": 1772346092.1453812,
+  "duration_seconds": 213.97066712379456,
+  "mood_samples": [
+    {
+      "timestamp": 1772345939.347251,
+      "stress_level": 8,
+      "notes": "Inferred from: slumped posture, heavy facial expression, verbalized rumination, regret, and significant financial stress.",
+      "context": "lost money in crypto"
+    },
+    {
+      "timestamp": 1772346072.506579,
+      "stress_level": 5,
+      "notes": "User adopted coping strategies (limiting price checks, setting time limit) and reported feeling calmer after breathing exercise. Inferred from: less tense expression, stated plan.",
+      "context": "financial stress"
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_type": "box breathing",
+      "start_time": 1772345955.657693,
+      "end_time": 1772346015.657693,
+      "duration_seconds": 60.0,
+      "effectiveness_rating": 5,
+      "notes": "User engaged in box breathing for approximately 60 seconds to address stress and tension related to financial loss."
+    }
+  ],
+  "initial_stress": 8,
+  "final_stress": 5,
+  "stress_reduction": 3,
+  "peak_stress": 8,
+  "lowest_stress": 5,
+  "conversation_turns": 0,
+  "key_topics": [
+    "financial stress"
+  ],
+  "insights": "Great progress! You reduced your stress level by 3 points (from 8 to 5). You completed 1 exercises: 1 Box Breathing. You showed strong resilience with fluctuations in stress during the session, indicating good capacity to respond to different techniques.",
+  "recommendations": [
+    "Aim for 10-15 minute sessions for better therapeutic benefit."
+  ],
+  "user_name": "Anonymous Participant",
+  "lifestyle_plan": "",
+  "improvement_plan": "",
+  "call_id": "calm-vision-access-demo"
+}
