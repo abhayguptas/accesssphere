@@ -3,6 +3,8 @@
 AccessSphere is a unified realtime accessibility and wellness app with two assistants:
 - **Navigation Assistant:** visual scene guidance for blind and low-vision users
 - **Wellness Coach:** stress-relief conversational guidance
+- **Full-Demo Link:** https://youtu.be/YtR5lKScvzU
+- **Wellness Coach Detailed Demo Link:** https://youtu.be/ewE--DlRmY8?si=N2njkrvN0-1BoTYf
 
 ## The problem we're solving
 
